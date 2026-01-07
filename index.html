@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List App</title>
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <main class="todo-app">
+      <h1>Todo List</h1>
+
+      <!-- INPUT FORM -->
+      <section class="todo-input">
+        <form id="todoForm">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="Add a new task..."
+            required
+          />
+
+          <input type="date" id="dateInput" />
+
+          <button type="submit" id="addTaskBtn">
+            <i class="fa-solid fa-plus"></i>
+          </button>
+        </form>
+      </section>
+
+      <!-- ACTION BAR -->
+      <section class="todo-actions">
+        <select id="filterStatus">
+          <option value="all">All</option>
+          <option value="pending">Pending</option>
+          <option value="completed">Completed</option>
+        </select>
+
+        <button id="deleteAllBtn">Delete All</button>
+      </section>
+
+      <!-- TODO LIST -->
+      <section class="todo-list">
+        <table>
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Due Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody id="todoBody"></tbody>
+        </table>
+
+        <p id="emptyState">No task found</p>
+      </section>
+    </main>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
